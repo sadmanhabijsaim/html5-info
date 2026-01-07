@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex box</title>
+    <style>
+        .container{
+            display: flex;
+        }
+        .container div{
+            border: 2px solid tomato;
+            height: 100px;
+            width: 200px;
+            font-size: 3em;
+            text-align: center;
+            /* text-align: justify; */
+        }
+
+        .box{
+            font-size: 3em;
+            height: 100px;
+            width: 200px;
+            border: 2px solid slateblue;
+            text-align: center;
+        }
+        .box-container{
+            display: flex;
+            gap: 50px;
+        }
+
+        .user{
+            font-size: 2em;
+            border: 2px solid yellowgreen;
+            height: 100px;
+            width: 200px;
+            background-color: skyblue;
+        }
+        .user-container{
+            display: flex;
+            justify-content: space-around;
+        }
+        .card-container{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+    </style>
+    <link rel="stylesheet" href="./styles/nav.css">
+</head>
+<body>
+    <header>
+    <nav>
+        <ul>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="center.html">Center</a></li>
+            <li><a href="form.html">From</a></li>
+            <li><a href="table.html">Table</a></li>
+            <li><a href="video.html">Video</a></li>
+        </ul>
+    </nav>
+
+   </header>
+    <div class="container">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+    </div>
+
+    <div class="box-container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+        <div class="box">6</div>
+    </div>
+    <div class="user-container">
+        <div class="user">User-1</div>
+        <div class="user">User-2</div>
+        <div class="user">User-3</div>
+        <div class="user">User-4</div>
+        <div class="user">User-5</div>
+        <div class="user">User-6</div>
+    </div>
+    <div class="card-container">
+        <div class="user">User-1</div>
+        <div class="user">User-2</div>
+        <div class="user">User-3</div>
+        <div class="user">User-4</div>
+        <div class="user">User-5</div>
+        <div class="user">User-6</div>
+        <div class="user">User-1</div>
+        <div class="user">User-2</div>
+        <div class="user">User-3</div>
+        <div class="user">User-4</div>
+        <div class="user">User-5</div>
+        <div class="user">User-6</div>
+        <div class="user">User-1</div>
+        <div class="user">User-2</div>
+        <div class="user">User-3</div>
+        <div class="user">User-4</div>
+        <div class="user">User-5</div>
+        <div class="user">User-6</div>
+        <div class="user">User-1</div>
+        <div class="user">User-2</div>
+        <div class="user">User-3</div>
+        <div class="user">User-4</div>
+        <div class="user">User-5</div>
+        <div class="user">User-6</div>
+        <div class="user">User-1</div>
+        <div class="user">User-2</div>
+        <div class="user">User-3</div>
+        <div class="user">User-4</div>
+        <div class="user">User-5</div>
+        <div class="user">User-6</div>
+        <div class="user">User-1</div>
+        <div class="user">User-2</div>
+        <div class="user">User-3</div>
+        <div class="user">User-4</div>
+        <div class="user">User-5</div>
+        <div class="user">User-6</div>
+        <div class="user">User-1</div>
+        <div class="user">User-2</div>
+        <div class="user">User-3</div>
+        <div class="user">User-4</div>
+        <div class="user">User-5</div>
+        <div class="user">User-6</div>
+    </div>
+</body>
+</html>
